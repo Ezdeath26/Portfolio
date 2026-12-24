@@ -5,13 +5,13 @@ import { createPortal } from "react-dom";
 
 type SlideshowProps = {
   images: string[];
-  alt: string;
+  alt?: string;
   colors?: [string, string];
 };
 
 export default function Slideshow({
   images,
-  alt,
+  alt = "Project preview",
   colors = ["#0f172a", "#1e293b"],
 }: SlideshowProps) {
   const [index, setIndex] = useState(0);
